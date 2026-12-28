@@ -24,3 +24,4 @@ customDnsEntries:
   - address=/actual.homelab.lan/192.168.1.246
   - address=/grafana.homelab.lan/192.168.1.246
   - address=/pihole.homelab.lan/192.168.1.246
+  - address=/proxmox.homelab.lan/192.168.1.246

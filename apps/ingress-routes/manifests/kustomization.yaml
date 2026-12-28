@@ -5,3 +5,4 @@ resources:
   - actual-budget-ingress.yaml
   - grafana-ingress.yaml
   - pihole-ingress.yaml
+  - proxmox-ingress.yaml
